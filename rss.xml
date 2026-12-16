@@ -1,18 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://w3.org">
     <channel>
 
-        <title>---</title>
-        <link>---</link>
-        <description>---</description>
+        <title>Blog de Jessica</title>
+        <link>https://jessy-sb.github.io/p12-san-antonio-buencamino-jessica/</link>
+        <description>Canal dedicado a la escritura de nuevas entradas</description>
+        <language>es-es</language>
+        <lastBuildDate>Wed, 16 Dec 2026 20:16:00 +0100</lastBuildDate>
+        <atom:link href="https://jessy-sb.github.io/p12-san-antonio-buencamino-jessica" rel="self" type="application/rss+xml" />
     
         <item>
-            <title>---</title>
-            <link>---</link>
-            <guid isPermaLink="false">---</guid>
-            <pubDate>---</pubDate>
-            <description>---</description>
-            <enclosure url="---" length="---" type="---"/>
+            <title>Entrada 1</title>
+            <link>https://jessy-sb.github.io/p12-san-antonio-buencamino-jessica</link>
+            <guid isPermaLink="false">2026-12-16-entrada1</guid>
+            <pubDate>Wed, 16 Dec 2026 20:16:00 +0100</pubDate>
+            <description>Mi primera entrada en este blog, no hay mucho que decir</description>
         </item>
         
     </channel>
