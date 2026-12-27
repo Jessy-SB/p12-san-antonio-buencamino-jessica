@@ -1,21 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://w3.org">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
 
         <title>Blog de Jessica</title>
         <link>https://jessy-sb.github.io/p12-san-antonio-buencamino-jessica/</link>
         <description>Canal dedicado a la escritura de nuevas entradas</description>
         <language>es-es</language>
-        <lastBuildDate>Wed, 16 Dec 2026 20:16:00 +0100</lastBuildDate>
-        <atom:link href="https://jessy-sb.github.io/p12-san-antonio-buencamino-jessica" rel="self" type="application/rss+xml" />
-    
+        <lastBuildDate>Sun, 27 Dec 2026 08:59:00 +0100</lastBuildDate>
+
+        <atom:link href="https://jessy-sb.github.io/p12-san-antonio-buencamino-jessica/rss.xml" rel="self" type="application/rss+xml" />
+
         <item>
             <title>Entrada 1</title>
-            <link>https://jessy-sb.github.io/p12-san-antonio-buencamino-jessica</link>
+            <link>https://jessy-sb.github.io/p12-san-antonio-buencamino-jessica/entradas/2026-12-16-entrada1.html</link>
             <guid isPermaLink="false">2026-12-16-entrada1</guid>
             <pubDate>Wed, 16 Dec 2026 20:16:00 +0100</pubDate>
             <description>Mi primera entrada en este blog, no hay mucho que decir</description>
         </item>
-        
+
+        <item>
+            <title>Entrada 2 - Una tarde comiendo tacos franceses</title>
+            <link>https://jessy-sb.github.io/p12-san-antonio-buencamino-jessica/entradas/2026-12-27-tacos-franceses.html</link>
+            <guid isPermaLink="false">2026-12-27-entrada2</guid>
+            <pubDate>Sun, 27 Dec 2026 08:57:00 +0100</pubDate>
+            <description><![CDATA[
+            <p>Ayer fui con mis amigos a comer tacos franceses. Nos lo pasamos genial.</p>
+            <img src="https://jessy-sb.github.io/p12-san-antonio-buencamino-jessica/img/tacos.jpg"
+            alt="Tacos franceses" width="400" height="300" />]]>
+            </description>
+        </item>
+
+        <item>
+            <title>Entrada 3 - Mi primera vez en el bingo</title>
+            <link>https://jessy-sb.github.io/p12-san-antonio-buencamino-jessica/entradas/2026-12-27-primera-vez-bingo.html</link>
+            <guid isPermaLink="false">2026-12-27-entrada3</guid>
+            <pubDate>Sun, 27 Dec 2026 08:59:00 +0100</pubDate>
+            <description><![CDATA[
+            <p>Luego de la comida de ayer, fuimos al bingo por primera vez y casi canto bingo, pero las señoras fueron mucho más rápidas que yo. Me quedé a una casilla de ganar y fue una experiencia muy divertida.</p>
+            <img src="https://jessy-sb.github.io/p12-san-antonio-buencamino-jessica/img/bingo.jpg"
+            alt="Cartones de bingo" width="400" height="300" />]]>
+            </description>
+        </item>
+
     </channel>
 </rss>
